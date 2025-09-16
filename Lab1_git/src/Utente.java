@@ -119,4 +119,8 @@ public class Utente {
 		return IMC;
 	}
 	
+	public void imprimirIMC(float IMC)
+	{
+		System.out.println("O IMC é "+IMC);
+	}
 }
