@@ -2,6 +2,8 @@
  * 
  */
 
+import java.util.Scanner;
+
 /**
  * 
  */
@@ -12,6 +14,7 @@ public class Utente {
 	 private int idade;
 	 private float altura;
 	 private int peso;
+	 Scanner input=new Scanner(System.in);
 	 
 	/**
 	 * @param nome
@@ -103,6 +106,17 @@ public class Utente {
 	public String toString() {
 		return "Utente [nome=" + nome + ", genero=" + genero + ", idade=" + idade + ", altura=" + altura + ", peso="
 				+ peso + "]";
+	}
+	
+	public float calcularIndMasCor (int peso,float altura)
+	{
+		while(altura<=0)
+		{
+			System.out.println("Introduza novamente a altura não pode ser menor ou igual a 0");
+			altura=input.nextFloat();
+		}
+		float IMC= peso/(altura*altura);
+		return IMC;
 	}
 	
 }
